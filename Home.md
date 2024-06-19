@@ -1,4 +1,6 @@
-1. Product Definition (Portable EdgeAI Device)
-2. Deelopment Board Introduction
-3. Product Features
-4. Sytem Block Diagram
+It's the home page of project categories:
+
+ 1.Product Definition (互動性AI瓦力造型履帶車 )
+ 2.Developement Board Introducttion
+ 3.Product Feature
+ 4.System Block Diagram
