@@ -4,3 +4,5 @@ It's the home page of project categories:
 2. Developement Board Introducttion
 3. Product Feature
 4. Systems Block Diagram
+5. Implementation
+6. Demo
